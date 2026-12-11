@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost:5003/calcular_media
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '{"nome": "Maria", "nt1": 70, "nt2": 80, "nt3": 90, "nt4": 60}'
+order: 6000

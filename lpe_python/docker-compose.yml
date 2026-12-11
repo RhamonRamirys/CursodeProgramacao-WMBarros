@@ -1,0 +1,13 @@
+# Serviços: COnstrução e COnfiguração do Container.
+services:
+  web:
+    build: .
+    container_name: flask-dev-python
+    ports:
+      - "5003:5003"
+    volumes:
+      - .:/app
+      - ./data:/app/data
+    environment:
+      - FLASK_APP=app.py
+    command: flask run --host=0.0.0.0 --port=5003 --reload

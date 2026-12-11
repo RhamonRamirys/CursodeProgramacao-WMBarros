@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost:5003/respostas_calculadora
+method: POST
+order: 7000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: '{"valor1": 10, "valor2": 5, "operacao": "soma"}'
